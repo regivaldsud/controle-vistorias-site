@@ -9,11 +9,11 @@ ramo `main`.
 | `index.html` | conteúdo |
 | `site.css` | aparência (computador e celular) |
 | `site.js` | menu do celular, abas das telas e imagem ampliada |
-| `img/` | telas de uma cópia de demonstração |
+| `img/` | logo do programa e telas de uma cópia de demonstração |
 
 ## Antes de mudar
-- **Nada real aqui.** Sem registros, fotos, nomes de pessoas ou organizações, brasões, endereços de
-  rede ou nome de computador. As telas vêm de uma cópia do programa com dados fictícios e emblema
-  genérico.
+- **Nenhum dado real.** Sem registros, fotos, nomes de pessoas, endereços de rede ou nome de
+  computador. As telas vêm de uma cópia do programa com dados fictícios. O logo é o oficial do
+  programa, incluído a pedido do responsável.
 - Ao atualizar a versão do programa, troque o número em `index.html`.
 - A página pede aos buscadores que não a indexem (`meta robots`). Isso não restringe o acesso.
