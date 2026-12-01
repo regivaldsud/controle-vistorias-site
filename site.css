@@ -1,4 +1,6 @@
 :root{
+  /* escala única do logo (altura): ícone 28 · topo 40 · rodapé 56 · destaque 168 */
+  --logo-icone:28px; --logo-topo:40px; --logo-rodape:56px; --logo-hero:168px;
   --fundo:#07090c; --painel:#0e1218; --linha:#222b37; --tinta:#eaeef5; --suave:#9aa7b8;
   --ouro:#c9a24a; --azul:#4a95ee; --ambar:#e0a12b; --vermelho:#e24a4a; --verde:#37ad68;
   --titulo:Bahnschrift,"DIN Alternate","Roboto Condensed","Arial Narrow",system-ui,sans-serif;
@@ -22,7 +24,6 @@ p{margin:0 0 16px}
 
 .topo{position:sticky;top:0;z-index:20;background:rgba(7,9,12,.94);border-bottom:1px solid var(--linha)}
 .topo-in{display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:62px}
-.marca img{flex:none}
 .marca{display:flex;align-items:center;gap:10px;color:var(--tinta);text-decoration:none;text-transform:uppercase;letter-spacing:.08em;font-size:.95rem}
 nav{display:flex;gap:4px;align-items:center}
 nav a{color:var(--suave);text-decoration:none;padding:8px 12px;text-transform:uppercase;letter-spacing:.07em;font-size:.86rem}
@@ -48,7 +49,12 @@ section{padding:76px 0;border-bottom:1px solid var(--linha)}
 .regua .r-ok{border-color:var(--azul)} .regua .r-atencao{border-color:var(--ambar)} .regua .r-fora{border-color:var(--vermelho)}
 
 .abre{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:48px;align-items:center}
-.brasao{width:clamp(110px,11vw,150px);height:auto;margin-right:24px}
+.logo{width:auto;flex:none}
+.logo-topo{height:var(--logo-topo)}
+.logo-hero{height:var(--logo-hero);margin-right:24px}
+.logo-rodape{height:var(--logo-rodape);margin-bottom:14px}
+.logo-icone{height:var(--logo-icone)}
+.atalho{display:flex;gap:12px;align-items:center;color:var(--suave);font-size:.94rem}
 
 .quadro{margin:24px 0 0}
 .amplia{display:block;width:100%;padding:0;border:1px solid #2c3746;background:var(--painel);cursor:zoom-in}
@@ -97,7 +103,6 @@ code{font:.9em Consolas,ui-monospace,monospace;background:#1a212c;padding:2px 6p
 
 footer{padding:34px 0 48px;color:var(--suave);font-size:.93rem}
 footer p{margin:0 0 6px}
-footer img{width:52px;margin-bottom:14px}
 
 dialog{width:100vw;max-width:100vw;height:100dvh;max-height:100dvh;margin:0;border:0;padding:14px;background:rgba(3,4,6,.97);color:var(--tinta)}
 dialog[open]{display:flex;flex-direction:column;gap:12px}
@@ -108,6 +113,7 @@ dialog form{text-align:right}
 .zoom-rol.cheia img{max-width:none;max-height:none;width:1440px}
 
 @media (max-width:920px){
+  :root{--logo-hero:132px}
   .grade,.grade.tres{grid-template-columns:repeat(2,minmax(0,1fr))}
   .grade.tres{grid-template-columns:1fr}
   .duplo,.duplo-cel{grid-template-columns:1fr;gap:28px}
@@ -127,7 +133,8 @@ dialog form{text-align:right}
   .grade,.grade.dois{grid-template-columns:1fr}
   .regua{grid-template-columns:1fr;gap:16px}
   .abre{grid-template-columns:1fr;gap:24px}
-  .brasao{order:-1;width:72px;margin:0;justify-self:start}
+  :root{--logo-hero:96px;--logo-topo:34px;--logo-rodape:48px}
+  .logo-hero{order:-1;margin:0;justify-self:start}
   .regua li{border-top:0;border-left:5px solid;padding:0 0 0 14px}
   .req div{grid-template-columns:1fr;gap:2px}
   .trilha li{flex-basis:130px}
