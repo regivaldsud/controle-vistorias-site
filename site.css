@@ -48,7 +48,7 @@ section{padding:76px 0;border-bottom:1px solid var(--linha)}
 .regua .r-ok{border-color:var(--azul)} .regua .r-atencao{border-color:var(--ambar)} .regua .r-fora{border-color:var(--vermelho)}
 
 .abre{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:48px;align-items:center}
-.brasao{width:clamp(190px,22vw,280px);height:auto}
+.brasao{width:clamp(110px,11vw,150px);height:auto;margin-right:24px}
 
 .quadro{margin:24px 0 0}
 .amplia{display:block;width:100%;padding:0;border:1px solid #2c3746;background:var(--painel);cursor:zoom-in}
@@ -127,7 +127,7 @@ dialog form{text-align:right}
   .grade,.grade.dois{grid-template-columns:1fr}
   .regua{grid-template-columns:1fr;gap:16px}
   .abre{grid-template-columns:1fr;gap:24px}
-  .brasao{order:-1;width:132px;justify-self:center}
+  .brasao{order:-1;width:72px;margin:0;justify-self:start}
   .regua li{border-top:0;border-left:5px solid;padding:0 0 0 14px}
   .req div{grid-template-columns:1fr;gap:2px}
   .trilha li{flex-basis:130px}
