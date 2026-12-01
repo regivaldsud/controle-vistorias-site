@@ -1,0 +1,205 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Controle de Vistorias — vistorias técnicas e projetos básicos com o prazo à vista</title>
+  <meta name="description" content="Programa para acompanhar Vistorias Técnicas e Projetos Básicos: alertas de prazo, gráficos, fotos pelo celular, notificação da organização e relatórios em PowerPoint.">
+  <meta name="robots" content="noindex, nofollow">
+  <meta name="theme-color" content="#07090c">
+  <meta property="og:title" content="Controle de Vistorias">
+  <meta property="og:description" content="Vistorias Técnicas e Projetos Básicos com o prazo à vista.">
+  <meta property="og:type" content="website">
+  <link rel="icon" href="img/icone.png">
+  <link rel="stylesheet" href="site.css">
+  <script src="site.js" defer></script>
+</head>
+<body>
+<a class="pular" href="#conteudo">Pular para o conteúdo</a>
+
+<header class="topo">
+  <div class="larg topo-in">
+    <a class="marca" href="#inicio"><img src="img/icone.png" alt="" width="34" height="34"><span>Controle de Vistorias</span></a>
+    <button class="menu-btn" type="button" aria-expanded="false" aria-controls="menu">Menu</button>
+    <nav id="menu" aria-label="Seções">
+      <a href="#processo">Processo</a>
+      <a href="#funcoes">Funções</a>
+      <a href="#telas">Telas</a>
+      <a href="#celular">Celular</a>
+      <a href="#dados">Dados</a>
+      <a class="cta" href="#instalar">Instalar</a>
+    </nav>
+  </div>
+</header>
+
+<main id="conteudo">
+
+<section class="hero" id="inicio">
+  <div class="larg">
+    <p class="selo">Versão 3.8.0 · Windows e celular</p>
+    <h1>Nenhuma vistoria vence sem ninguém ver.</h1>
+    <p class="lide">O Controle de Vistorias acompanha cada Vistoria Técnica e Projeto Básico, da solicitação à finalização, e coloca na primeira tela o que está fora do prazo e o que vence nos próximos 7 dias.</p>
+    <div class="acoes">
+      <a class="botao cheio" href="#telas">Ver as telas</a>
+      <a class="botao" href="#instalar">Como instalar</a>
+    </div>
+
+    <ol class="regua" aria-label="Como o programa classifica o prazo de uma vistoria">
+      <li class="r-ok"><b>No prazo</b><span>enviada à organização responsável</span></li>
+      <li class="r-atencao"><b>◷ Vence em 7 dias</b><span>entra na central de alertas</span></li>
+      <li class="r-fora"><b>⚠ Fora do prazo</b><span>com os dias de atraso e o botão de notificar</span></li>
+    </ol>
+
+    <figure class="quadro">
+      <button class="amplia" type="button"><img src="img/painel.webp" width="1440" height="900" alt="Painel com indicadores, fluxo do processo e central de alertas"></button>
+      <figcaption>Centro de Operações de Engenharia. Todas as telas deste site usam dados fictícios.</figcaption>
+    </figure>
+  </div>
+</section>
+
+<section id="processo">
+  <div class="larg">
+    <h2>O mesmo processo do início ao fim</h2>
+    <p class="sub">As etapas aparecem iguais no painel e no cadastro. No painel, cada uma mostra a contagem e filtra a lista com um clique.</p>
+
+    <h3 class="trilha-t">Vistoria Técnica</h3>
+    <ol class="trilha">
+      <li>Solicitada</li><li>Enviada</li><li>Realizada</li><li>Finalizada</li>
+    </ol>
+    <h3 class="trilha-t">Projeto Básico</h3>
+    <ol class="trilha">
+      <li>Criada</li><li>Enviada</li><li>Em contratação</li><li>Obra iniciada</li><li>Finalizada ou suspensa</li>
+    </ol>
+
+    <div class="nota">
+      <b>Conferência ao salvar.</b> O programa bloqueia finalização sem data, anterior à solicitação ou no futuro, e pede confirmação quando as datas não combinam. Cadastros com pendência aparecem na central de alertas e abrem direto na edição.
+    </div>
+  </div>
+</section>
+
+<section id="funcoes">
+  <div class="larg">
+    <h2>O que o programa faz</h2>
+    <div class="grade">
+      <article><h3>Central de alertas</h3><p>Fora do prazo, a vencer em 7 dias e cadastro incompleto, com ver, editar, fotografar e notificar em cada linha.</p></article>
+      <article><h3>Indicadores</h3><p>Registros, vistorias em curso, conclusão, tempo médio e mediana até finalizar, cada um com a tendência dos últimos 12 meses.</p></article>
+      <article><h3>Gráficos e análises</h3><p>Fluxo mensal, mapa de calor por comando e mês, tempo em aberto, estoque e atraso por organização. Todo gráfico tem a tabela com os números.</p></article>
+      <article><h3>Fotos da vistoria</h3><p>Tire pela câmera do celular ou escolha da galeria. Cada foto é reduzida no aparelho antes do envio e fica ligada à solicitação.</p></article>
+      <article><h3>Relatórios</h3><p>Prévia na tela, impressão em PDF, exportação em HTML e apresentação em PowerPoint, por tipo, prazo, período, comando e organização.</p></article>
+      <article><h3>Filtros e exportação</h3><p>Busca, filtros e ordenação na lista de solicitações. Exporta em JSON e Excel; importa de backup em JSON, Excel ou CSV.</p></article>
+    </div>
+
+    <div class="duplo">
+      <div>
+        <h2>Notifique a organização sem redigir do zero</h2>
+        <p>Escolha o tipo de aviso: cobrança de prazo vencido, prazo próximo, encaminhamento ou pedido de atualização. O texto sai pronto, com as solicitações marcadas, e pode ser editado.</p>
+        <ul class="lista">
+          <li>Abre o WhatsApp ou o programa de e-mail com a mensagem preenchida, ou copia o texto.</li>
+          <li><b>Quem envia é sempre você.</b> O programa só prepara.</li>
+          <li>Cada aviso fica no histórico da vistoria, com data, canal e destino.</li>
+          <li><b>Notificar OMs</b> prepara uma mensagem por organização com todas as vistorias vencidas dela.</li>
+        </ul>
+      </div>
+      <figure class="quadro">
+        <button class="amplia" type="button"><img src="img/notificar.webp" width="1440" height="900" loading="lazy" alt="Janela de notificação com as solicitações marcadas e a mensagem pronta"></button>
+      </figure>
+    </div>
+  </div>
+</section>
+
+<section id="telas">
+  <div class="larg">
+    <h2>Telas</h2>
+    <p class="sub">No computador, cada aba cabe na altura da tela e só as listas longas rolam. Toque na imagem para ampliar.</p>
+    <div class="abas" role="tablist" aria-label="Telas do programa">
+      <button role="tab" type="button" data-img="painel" data-leg="Painel: indicadores, fluxo do processo e central de alertas." aria-selected="true">Painel</button>
+      <button role="tab" type="button" data-img="vistorias" data-leg="Vistorias: status, cumprimento do prazo, organização responsável e fluxo mensal." aria-selected="false">Vistorias</button>
+      <button role="tab" type="button" data-img="organizacoes" data-leg="Organizações: pendentes e finalizadas por comando e organização, e VT × PB." aria-selected="false">Organizações</button>
+      <button role="tab" type="button" data-img="analises" data-leg="Análises: mapa de calor, tempo em aberto, estoque e atraso por organização." aria-selected="false">Análises</button>
+      <button role="tab" type="button" data-img="solicitacoes" data-leg="Solicitações: todos os registros, com filtros, ordenação e ações em cada linha." aria-selected="false">Solicitações</button>
+      <button role="tab" type="button" data-img="relatorios" data-leg="Relatórios: controles à esquerda e prévia à direita." aria-selected="false">Relatórios</button>
+      <button role="tab" type="button" data-img="tema-verde" data-leg="Tema Verde. Há também o Preto, que é o padrão, e o Branco." aria-selected="false">Tema Verde</button>
+    </div>
+    <figure class="quadro" role="tabpanel">
+      <button class="amplia" type="button"><img id="tela" src="img/painel.webp" width="1440" height="900" loading="lazy" alt="Painel: indicadores, fluxo do processo e central de alertas."></button>
+      <figcaption id="tela-leg" aria-live="polite">Painel: indicadores, fluxo do processo e central de alertas.</figcaption>
+    </figure>
+  </div>
+</section>
+
+<section id="celular">
+  <div class="larg duplo duplo-cel">
+    <div>
+      <h2>No campo, pelo celular</h2>
+      <p>É o mesmo programa e a mesma base. A versão do celular começa pelos alertas, abre a câmera direto de cada vistoria e deixa notificar a organização.</p>
+      <ol class="passos">
+        <li>No computador, abra <b>Conectar celular</b>. A janela mostra dois códigos QR.</li>
+        <li>Com o primeiro, instale o <b>Tailscale</b> e entre com a mesma conta do computador.</li>
+        <li>Com o segundo, abra a versão do celular e adicione à tela inicial.</li>
+      </ol>
+      <p class="miudo">O acesso passa pela sua rede privada do Tailscale, e o computador precisa estar ligado. Sem o servidor, o aplicativo já instalado abre a cópia local; as alterações ficam em fila e são enviadas quando ele volta.</p>
+    </div>
+    <div class="telefones">
+      <figure><button class="amplia" type="button"><img src="img/celular-painel.webp" width="585" height="1266" loading="lazy" alt="Central de alertas no celular, tema Preto"></button></figure>
+      <figure><button class="amplia" type="button"><img src="img/celular-lista.webp" width="585" height="1266" loading="lazy" alt="Lista de solicitações no celular, tema Verde"></button></figure>
+    </div>
+  </div>
+</section>
+
+<section id="dados">
+  <div class="larg">
+    <h2>Onde ficam os dados</h2>
+    <div class="grade tres">
+      <article><h3>No seu computador</h3><p>A base é um arquivo na pasta de dados escolhida na instalação. O servidor local atende o próprio computador; o celular chega a ele pela sua rede privada.</p></article>
+      <article><h3>Gravação protegida</h3><p>Cada gravação mantém uma cópia anterior, e o programa recusa gravar uma base vazia sobre uma base preenchida.</p></article>
+      <article><h3>Cópia no Git</h3><p>O botão <b>Salvar no GitHub</b> cria um backup datado e envia ao repositório privado configurado, incluindo as fotos.</p></article>
+    </div>
+  </div>
+</section>
+
+<section id="instalar">
+  <div class="larg">
+    <h2>Como obter e instalar</h2>
+    <div class="aviso"><b>Distribuição restrita.</b> Não há download público. O instalador e o código são entregues somente a pessoas autorizadas; peça ao responsável pelo programa na sua organização.</div>
+    <div class="grade dois">
+      <article>
+        <h3>Com o instalador</h3>
+        <ol class="passos">
+          <li>Execute <code>Controle-de-Vistorias-Setup-3.8.0.exe</code>. Instala só para o seu usuário, sem pedir administrador.</li>
+          <li>Na primeira instalação, escolha a <b>pasta dos dados</b>. Para usar o <b>Salvar no GitHub</b>, escolha a pasta do repositório clonado.</li>
+          <li>Abra <b>Controle de Vistorias</b> no Menu Iniciar. A tela abre em janela própria; ao fechar, o servidor se encerra sozinho depois de alguns minutos.</li>
+        </ol>
+      </article>
+      <article>
+        <h3>Sem instalar</h3>
+        <ol class="passos">
+          <li>Clone o repositório autorizado.</li>
+          <li>Instale o Python 3.11 ou mais recente.</li>
+          <li>Execute <code>INICIAR-APLICATIVO.bat</code>.</li>
+        </ol>
+      </article>
+    </div>
+    <h3 class="req-t">Você vai precisar de</h3>
+    <dl class="req">
+      <div><dt>Computador</dt><dd>Windows com Edge ou Chrome</dd></div>
+      <div><dt>Backup no GitHub</dt><dd>Git para Windows, autenticado na conta com acesso ao repositório</dd></div>
+      <div><dt>Celular</dt><dd>Tailscale no computador e no celular, na mesma conta, com a publicação configurada no computador</dd></div>
+    </dl>
+  </div>
+</section>
+
+</main>
+
+<footer>
+  <div class="larg">
+    <p><b>Controle de Vistorias</b> · versão 3.8.0</p>
+    <p>As telas são de uma cópia de demonstração: organizações, pessoas, documentos, datas e números são fictícios.</p>
+  </div>
+</footer>
+
+<dialog id="zoom" aria-label="Imagem ampliada">
+  <form method="dialog"><button class="botao">Fechar</button></form>
+  <div class="zoom-rol"><img alt=""></div>
+</dialog>
+</body>
+</html>
